@@ -1,15 +1,15 @@
-<h1 align="center">Hi there, I'm Sedric Pineda 👋</h1>
+<h1 align="center">Hi there, I'm Sedric Pineda</h1>
 <h3 align="center">Computer Science Student · Aspiring Developer · Database Enthusiast</h3>
 
 ---
 
-## 🙋‍♂️ About Me
+## About Me
 
 I'm **Sedric Pineda**, a coder at heart with a strong interest in database management. I enjoy breaking down difficult problems and turning them into clean, well-crafted solutions. My adventure in technology officially began when I enrolled in the **BS Computer Science** program, and I've been building and learning ever since.
 
 ---
 
-## 🎓 Education
+## Education
 
 | Degree | School | Year |
 |--------|--------|------|
@@ -17,7 +17,7 @@ I'm **Sedric Pineda**, a coder at heart with a strong interest in database manag
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 - [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1B96EB059E8B63D4BE2A56C1810D9BEBEB9836A1F414CF050B633BDA721367EB)
 - [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=6476F62A3FAB1BA413202E68134333B4526EE655DBF457BD07F30400AC253AF3)
@@ -26,7 +26,7 @@ I'm **Sedric Pineda**, a coder at heart with a strong interest in database manag
 
 ---
 
-## 🛠️ Skill Sets
+## Skill Sets
 
 **Programming**
 
@@ -46,10 +46,10 @@ I'm **Sedric Pineda**, a coder at heart with a strong interest in database manag
 
 ---
 
-## 📫 You May Reach Me At
+## You May Reach Me At
 
-- 💼 **LinkedIn:** [linkedin.com/in/sedric-pineda-287ab3401](https://www.linkedin.com/in/sedric-pineda-287ab3401/)
-- 📧 **Email:** [pinedasedric@gmail.com](mailto:pinedasedric@gmail.com)
+- **LinkedIn:** [linkedin.com/in/sedric-pineda-287ab3401](https://www.linkedin.com/in/sedric-pineda-287ab3401/)
+- **Email:** [pinedasedric@gmail.com](mailto:pinedasedric@gmail.com)
 
 ---
 
