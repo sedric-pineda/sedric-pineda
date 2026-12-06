@@ -11,9 +11,7 @@ I'm **Sedric Pineda**, a coder at heart with a strong interest in database manag
 
 ## Education
 
-| Degree | School | Year |
-|--------|--------|------|
-| **BS Computer Science** | New Era University | 2025 – Present |
+**BS Computer Science**, New Era University, 2025 – Present
 
 ---
 
