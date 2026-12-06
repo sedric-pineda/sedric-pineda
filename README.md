@@ -50,7 +50,3 @@ I'm **Sedric Pineda**, a coder at heart with a strong interest in database manag
 
 - **LinkedIn:** [linkedin.com/in/sedric-pineda-287ab3401](https://www.linkedin.com/in/sedric-pineda-287ab3401/)
 - **Email:** [pinedasedric@gmail.com](mailto:pinedasedric@gmail.com)
-
----
-
-<p align="center"><i>Thanks for visiting my profile!</i></p>
